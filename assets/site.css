@@ -175,6 +175,9 @@ details.faq summary { font-weight: 600; cursor: pointer; }
 .hero h1 { font-size: clamp(38px, 6.5vw, 66px); }
 .hero .lede { margin: 0 auto 26px; max-width: 640px; font-size: clamp(18px, 2.3vw, 21px); color: #D5D8E6; }
 .hero .btns { justify-content: center; }
+/* Apple's official badge: keep the artwork as is, with clear space of at least 1/4 of its height. */
+.store-badge { display: inline-flex; margin: 3px; }
+.store-badge img { display: block; width: auto; height: 52px; }
 .hero .note { color: var(--muted); font-size: 14px; }
 .quote { text-align: center; font-size: clamp(20px, 3vw, 28px); color: #E6E8F2; margin: 56px auto; max-width: 760px; }
 .quote span { color: var(--orange); }
