@@ -45,7 +45,7 @@ footer.site { border-top: 1px solid var(--line); color: var(--muted); font-size:
 footer.site .in { max-width: 1160px; margin: 0 auto; padding: 28px 20px; display: flex; flex-wrap: wrap; gap: 12px 22px; justify-content: space-between; }
 footer.site a { color: var(--muted); }
 @media (max-width: 860px) {
-  .docs { grid-template-columns: 1fr; }
+  .docs { grid-template-columns: minmax(0, 1fr); }
   .side { position: static; display: flex; flex-wrap: wrap; gap: 4px; }
   .side .label { display: none; }
   .topbar nav { display: none; }
@@ -150,6 +150,10 @@ tr:last-child td { border-bottom: 0; }
   background: linear-gradient(135deg, rgba(97,92,242,0.55), rgba(10,132,255,0.35)); backdrop-filter: blur(6px);
   transform: rotateX(58deg) rotateZ(-10deg); display: grid; place-items: center; font-weight: 700; letter-spacing: 0.04em; }
 .layers .sheet:nth-child(1) { top: 0; opacity: 0.55; } .layers .sheet:nth-child(2) { top: 45px; opacity: 0.75; } .layers .sheet:nth-child(3) { top: 90px; }
+
+/* Phones: shrink the hero pad so the knob isn't cut off (overrides the inline --s). */
+@media (max-width: 480px) { .stage .pad3d { --s: 0.72 !important; } }
+@media (max-width: 345px) { .stage .pad3d { --s: 0.58 !important; } }
 
 @media (prefers-reduced-motion: reduce) {
   .pad3d .body, .pad3d .k, .pad3d .knob { animation: none !important; }
