@@ -184,3 +184,4 @@ details.faq summary { font-weight: 600; cursor: pointer; }
 
 .badges { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
 .badges img { display: block; }
+footer.site a { white-space: nowrap; }
